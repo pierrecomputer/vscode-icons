@@ -142,6 +142,7 @@
         "yml": "yml",
         "yaml": "yml",
         "zig": "zig",
+        "prisma": "prisma",
         "code-workspace": "vscode"
       },
       "file_stems": {
@@ -156,6 +157,10 @@
         ".gitattributes": "git",
         ".gitmodules": "git",
         ".gitkeep": "git",
+        "nuxt.config.js": "nuxt",
+        "nuxt.config.ts": "nuxt",
+        "nuxt.config.mjs": "nuxt",
+        "nuxt.config.mts": "nuxt",
         "bootstrap.min.css": "bootstrap-duo",
         "bootstrap.css": "bootstrap-duo",
         "bootstrap.min.js": "bootstrap-duo",
@@ -164,6 +169,26 @@
         "bootstrap.bundle.js": "bootstrap-duo",
         "mix.lock": "lang-elixir",
         ".terraform.lock.hcl": "terraform",
+        "AGENTS.md": "agents",
+        "AGENTS.override.md": "agents",
+        "drizzle.config.ts": "drizzle",
+        "drizzle.config.js": "drizzle",
+        "mise.toml": "mise",
+        ".mise.toml": "mise",
+        "mise.local.toml": "mise",
+        ".mise.local.toml": "mise",
+        "mise.lock": "mise",
+        "mise.local.lock": "mise",
+        "prisma.config.ts": "prisma",
+        "prisma.config.js": "prisma",
+        "prisma.config.mts": "prisma",
+        "prisma.config.mjs": "prisma",
+        "prisma.config.cts": "prisma",
+        "prisma.config.cjs": "prisma",
+        "vercel.json": "vercel",
+        "vercel.ts": "vercel",
+        "vercel.toml": "vercel",
+        ".vercelignore": "vercel",
         "package.json": "npm",
         "package-lock.json": "npm",
         ".npmrc": "npm",
@@ -377,6 +402,9 @@
         "git": {
           "path": "./icons/git-color.svg"
         },
+        "nuxt": {
+          "path": "./icons/nuxt-color.svg"
+        },
         "astro": {
           "path": "./icons/astro-color.svg"
         },
@@ -415,6 +443,24 @@
         },
         "zig": {
           "path": "./icons/zig-color.svg"
+        },
+        "agents": {
+          "path": "./icons/agents-color.svg"
+        },
+        "drizzle": {
+          "path": "./icons/drizzle-color.svg"
+        },
+        "mise": {
+          "path": "./icons/mise-color.svg"
+        },
+        "prisma": {
+          "path": "./icons/prisma-color.svg"
+        },
+        "prisma-legacy": {
+          "path": "./icons/prisma-legacy-color.svg"
+        },
+        "vercel": {
+          "path": "./icons/vercel-color.svg"
         },
         "npm": {
           "path": "./icons/npm-color.svg"
@@ -620,6 +666,7 @@
         "yml": "yml",
         "yaml": "yml",
         "zig": "zig",
+        "prisma": "prisma",
         "code-workspace": "vscode"
       },
       "file_stems": {
@@ -634,6 +681,10 @@
         ".gitattributes": "git",
         ".gitmodules": "git",
         ".gitkeep": "git",
+        "nuxt.config.js": "nuxt",
+        "nuxt.config.ts": "nuxt",
+        "nuxt.config.mjs": "nuxt",
+        "nuxt.config.mts": "nuxt",
         "bootstrap.min.css": "bootstrap-duo",
         "bootstrap.css": "bootstrap-duo",
         "bootstrap.min.js": "bootstrap-duo",
@@ -642,6 +693,26 @@
         "bootstrap.bundle.js": "bootstrap-duo",
         "mix.lock": "lang-elixir",
         ".terraform.lock.hcl": "terraform",
+        "AGENTS.md": "agents",
+        "AGENTS.override.md": "agents",
+        "drizzle.config.ts": "drizzle",
+        "drizzle.config.js": "drizzle",
+        "mise.toml": "mise",
+        ".mise.toml": "mise",
+        "mise.local.toml": "mise",
+        ".mise.local.toml": "mise",
+        "mise.lock": "mise",
+        "mise.local.lock": "mise",
+        "prisma.config.ts": "prisma",
+        "prisma.config.js": "prisma",
+        "prisma.config.mts": "prisma",
+        "prisma.config.mjs": "prisma",
+        "prisma.config.cts": "prisma",
+        "prisma.config.cjs": "prisma",
+        "vercel.json": "vercel",
+        "vercel.ts": "vercel",
+        "vercel.toml": "vercel",
+        ".vercelignore": "vercel",
         "package.json": "npm",
         "package-lock.json": "npm",
         ".npmrc": "npm",
@@ -855,6 +926,9 @@
         "git": {
           "path": "./icons/git-color-light.svg"
         },
+        "nuxt": {
+          "path": "./icons/nuxt-color-light.svg"
+        },
         "astro": {
           "path": "./icons/astro-color-light.svg"
         },
@@ -893,6 +967,24 @@
         },
         "zig": {
           "path": "./icons/zig-color-light.svg"
+        },
+        "agents": {
+          "path": "./icons/agents-color-light.svg"
+        },
+        "drizzle": {
+          "path": "./icons/drizzle-color-light.svg"
+        },
+        "mise": {
+          "path": "./icons/mise-color-light.svg"
+        },
+        "prisma": {
+          "path": "./icons/prisma-color-light.svg"
+        },
+        "prisma-legacy": {
+          "path": "./icons/prisma-legacy-color-light.svg"
+        },
+        "vercel": {
+          "path": "./icons/vercel-color-light.svg"
         },
         "npm": {
           "path": "./icons/npm-color-light.svg"
