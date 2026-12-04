@@ -10,7 +10,7 @@ concurrency:
 
 jobs:
   package:
-    name: Build release packages
+    name: Build release package
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -43,12 +43,6 @@ jobs:
       - name: Package extension
         run: npm run package
 
-      - name: Validate npm package
-        run: npm run validate:npm
-
-      - name: Pack npm package
-        run: npm pack
-
       - name: Upload VSIX to GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -57,14 +51,12 @@ jobs:
           "pierre-vscode-icons-${{ steps.version.outputs.version }}.vsix"
           --clobber
 
-      - name: Upload release packages
+      - name: Upload release package
         uses: actions/upload-artifact@v4
         with:
           name: release-packages
           if-no-files-found: error
-          path: |
-            pierre-vscode-icons-${{ steps.version.outputs.version }}.vsix
-            pierre-vscode-icons-${{ steps.version.outputs.version }}.tgz
+          path: pierre-vscode-icons-${{ steps.version.outputs.version }}.vsix
 
   vscode-marketplace:
     name: Publish to VS Marketplace
@@ -84,7 +76,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Download release packages
+      - name: Download release package
         uses: actions/download-artifact@v4
         with:
           name: release-packages
@@ -108,7 +100,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Download release packages
+      - name: Download release package
         uses: actions/download-artifact@v4
         with:
           name: release-packages
@@ -120,32 +112,3 @@ jobs:
           npx --yes ovsx@1.4.0 publish
           "pierre-vscode-icons-${{ needs.package.outputs.version }}.vsix"
           --pat "$OVSX_PAT"
-
-  npm:
-    name: Publish to npm
-    needs: package
-    runs-on: ubuntu-latest
-    permissions:
-      id-token: write
-      contents: read
-
-    steps:
-      - name: Setup Node.js
-        uses: actions/setup-node@v5
-        with:
-          node-version: '22'
-          registry-url: 'https://registry.npmjs.org'
-
-      - name: Download release packages
-        uses: actions/download-artifact@v4
-        with:
-          name: release-packages
-
-      - name: Publish to npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: >-
-          npm publish
-          "pierre-vscode-icons-${{ needs.package.outputs.version }}.tgz"
-          --access public
-          --provenance
