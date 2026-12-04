@@ -40,6 +40,11 @@ const overrides = [
 
 const frameworks = [
   {
+    name: "nuxt",
+    color: color(palette.green),
+    fileNames: ["nuxt.config.js", "nuxt.config.ts", "nuxt.config.mjs", "nuxt.config.mts"],
+  },
+  {
     name: "astro",
     color: duoColor(palette.purple, palette.pink),
     fileExtensions: ["astro"],
@@ -127,6 +132,50 @@ const languages = [
 // ---------------------------------------------------------------------------
 
 const tooling = [
+  {
+    name: "agents",
+    color: color(palette.gray),
+    fileNames: ["AGENTS.md", "AGENTS.override.md"],
+  },
+  {
+    name: "drizzle",
+    color: color(palette.green),
+    fileNames: ["drizzle.config.ts", "drizzle.config.js"],
+  },
+  {
+    name: "mise",
+    color: color(palette.purple),
+    fileNames: [
+      "mise.toml",
+      ".mise.toml",
+      "mise.local.toml",
+      ".mise.local.toml",
+      "mise.lock",
+      "mise.local.lock",
+    ],
+  },
+  {
+    name: "prisma",
+    color: color(palette.cyan),
+    fileExtensions: ["prisma"],
+    fileNames: [
+      "prisma.config.ts",
+      "prisma.config.js",
+      "prisma.config.mts",
+      "prisma.config.mjs",
+      "prisma.config.cts",
+      "prisma.config.cjs",
+    ],
+  },
+  {
+    name: "prisma-legacy",
+    color: color(palette.indigo),
+  },
+  {
+    name: "vercel",
+    color: { dark: "#ffffff", light: "#000000" },
+    fileNames: ["vercel.json", "vercel.ts", "vercel.toml", ".vercelignore"],
+  },
   {
     name: "npm",
     color: color(palette.red),
