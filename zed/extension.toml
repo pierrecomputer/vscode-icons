@@ -1,6 +1,6 @@
 id = "pierre-icons"
 name = "Pierre Icons"
-version = "0.0.12"
+version = "0.0.13"
 schema_version = 1
 authors = ["Pierre Computer Company <support@pierre.co>"]
 description = "Minimal, default, and complete file icon themes from Pierre."
