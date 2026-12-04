@@ -125,4 +125,9 @@ export default [
     color: color(palette.vermilion),
     fileNames: [".gitignore", ".gitattributes", ".gitmodules", ".gitkeep"],
   },
+  {
+    name: "mcp",
+    color: color(palette.teal),
+    fileExtensions: ["mcp"],
+  },
 ];
