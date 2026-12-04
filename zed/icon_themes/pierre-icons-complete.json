@@ -124,6 +124,7 @@
         "jsonc": "braces",
         "json5": "braces",
         "jsonl": "braces",
+        "mcp": "mcp",
         "astro": "astro",
         "svelte": "svelte",
         "vue": "vue",
@@ -402,6 +403,9 @@
         "git": {
           "path": "./icons/git-color.svg"
         },
+        "mcp": {
+          "path": "./icons/mcp-color.svg"
+        },
         "nuxt": {
           "path": "./icons/nuxt-color.svg"
         },
@@ -648,6 +652,7 @@
         "jsonc": "braces",
         "json5": "braces",
         "jsonl": "braces",
+        "mcp": "mcp",
         "astro": "astro",
         "svelte": "svelte",
         "vue": "vue",
@@ -925,6 +930,9 @@
         },
         "git": {
           "path": "./icons/git-color-light.svg"
+        },
+        "mcp": {
+          "path": "./icons/mcp-color-light.svg"
         },
         "nuxt": {
           "path": "./icons/nuxt-color-light.svg"
